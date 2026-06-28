@@ -2,13 +2,13 @@
 
 Bienvenido a este repositorio de ejemplo creado para practicar el flujo de trabajo con Pull Requests en GitHub.
 
-## Caracteristicas
+## Características
 
-- Estructura simple y facil de entender
+- Estructura simple y fácil de entender
 - Ideal para aprender git y GitHub
 - Listo para colaborar
 
-## Como empezar
+## Cómo empezar
 
 1. Clona el repositorio
 2. Explora los archivos
@@ -16,4 +16,4 @@ Bienvenido a este repositorio de ejemplo creado para practicar el flujo de traba
 
 ## Contribuir
 
-Si encuentras algun error o quieres mejorar algo, no dudes en abrir un issue o un Pull Request.
+Si encuentras algún error o quieres mejorar algo, no dudes en abrir un issue o un Pull Request.
